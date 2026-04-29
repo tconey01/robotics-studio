@@ -22,9 +22,9 @@ for sid in [1, 2, 3, 4, 5, 6, 7, 8]:
     except Exception as e:
         print(f"Could not init servo {sid}: {e}")
 
-PERIOD = 1.0
-SAMPLE_DT = 0.06
-MOVE_TIME = 60
+PERIOD = 0.86
+SAMPLE_DT = 0.07
+MOVE_TIME = 70
 DURATION = 15.0
 
 W = 2 * math.pi / PERIOD
@@ -37,7 +37,7 @@ YAW_PITCH_LEAD = 0.0
 HARMONIC_AMP = 0.0
 HARMONIC_PHASE = math.pi / 2
 
-LEG_BEND = 15.0
+LEG_BEND = 25.0
 TURN_OFFSET = -3.0
 
 FL_YAW_C = 110.4;  FL_PITCH_C = 131.3
